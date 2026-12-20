@@ -27,6 +27,8 @@ node watcher/install.mjs server --ssh <ssh alias> --url https://your-site.exampl
 node watcher/install.mjs site --site-path ../your-site --url https://your-site.example --operator you@example.com
 ```
 
+Each release is also signed: `gh attestation verify vuln-watch-X.Y.Z.tar.gz -R KlawsFX/vuln-watch-release`.
+
 `README.md` inside the download lists every option, alert channel and site plugin.
 The WordPress plugin is also attached on its own (`vuln-watch-wordpress-X.Y.Z.zip`):
 Plugins → Add New → Upload Plugin.
