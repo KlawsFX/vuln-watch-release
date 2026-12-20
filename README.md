@@ -36,7 +36,8 @@ Plugins → Add New → Upload Plugin.
 ## License
 
 Free for personal and noncommercial use ([PolyForm Noncommercial 1.0.0](LICENSE.md)). Companies and any
-commercial use need a paid commercial license: contact@klawsfx.com. The WordPress plugin is
+commercial use need a paid commercial license, €99 a year per company:
+[buy it at klawsfx.com](https://klawsfx.com/tools/vuln-watch). Questions: contact@klawsfx.com. The WordPress plugin is
 GPL-2.0-or-later. Security problems: [SECURITY.md](SECURITY.md).
 
 If vuln-watch helps you: [buy me a coffee on Ko-fi](https://ko-fi.com/klawsfx).
